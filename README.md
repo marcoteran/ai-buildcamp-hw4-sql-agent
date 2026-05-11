@@ -54,7 +54,3 @@ make tests
 make tests-s
 make tests-parallel
 ```
-
-## Submission
-
-Submit the public GitHub repository URL for this homework repository as the Homework URL. Do not submit a capstone repository URL.
